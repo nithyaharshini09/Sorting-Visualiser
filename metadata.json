@@ -1,0 +1,6 @@
+{
+  "name": "SortScape: Algorithm Visualizer",
+  "description": "An interactive tool to visualize and step through sorting algorithms including Bubble, Selection, and Insertion sort with real-time complexity analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
